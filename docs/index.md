@@ -3,7 +3,7 @@ layout: home
 
 ---
 
-# fuuid - Functional UUID [![Build Status](https://travis-ci.com/ChristopherDavenport/fuuid.svg?branch=master)](https://travis-ci.com/ChristopherDavenport/fuuid) [![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.chrisdavenport/fuuid_2.12/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.chrisdavenport/fuuid_2.12)
+# fuuid - Functional UUID [![Build Status](https://travis-ci.com/ChristopherDavenport/fuuid.svg?branch=master)](https://travis-ci.com/ChristopherDavenport/fuuid) [![Maven Central](https://img.shields.io/maven-central/v/io.chrisdavenport/fuuid_2.12)](https://central.sonatype.com/artifact/io.chrisdavenport/fuuid_2.12)
 
 Java UUID's aren't "exceptionally" safe. Operations throw and are not
 referentially transparent. We can fix that.
